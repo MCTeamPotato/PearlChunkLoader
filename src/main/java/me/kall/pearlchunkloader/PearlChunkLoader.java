@@ -1,6 +1,6 @@
 package me.kall.pearlchunkloader;
 
-import net.minecraftforge.fml.common.Mod;
+import net.neoforged.fml.common.Mod;
 
 @Mod(PearlChunkLoader.MOD_ID)
 public final class PearlChunkLoader {
