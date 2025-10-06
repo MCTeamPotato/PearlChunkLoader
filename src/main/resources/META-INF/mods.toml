@@ -1,0 +1,13 @@
+modLoader = "javafml"
+loaderVersion = "[36,)"
+#issueTrackerURL = ""
+license = "MIT"
+
+[[mods]]
+modId = "pearlchunkloader"
+version = "${version}"
+displayName = "PearlChunkLoader"
+authors = "Kall"
+description = '''
+'''
+#logoFile = ""
